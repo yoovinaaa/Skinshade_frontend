@@ -3,7 +3,7 @@
    ke akun, dan mengganti tombol Masuk/Daftar menjadi nama + Keluar saat sudah login. */
 (() => {
   // Alamat folder skinshade_api di XAMPP. Saat online, ganti ke URL hosting PHP-mu.
-  const API_BASE = window.SKINSHADE_API || 'https://commercial-naturals-setup-christmas.trycloudflare.com';
+  const API_BASE = window.SKINSHADE_API || 'https://describe-jets-karen-editorial.trycloudflare.com';
   const TOKEN_KEY = 'skinshadeToken';
   const USER_KEY = 'skinshadeUser';
 
